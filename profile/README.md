@@ -20,6 +20,7 @@ We study process systems engineering methods for chemical engineering, with an e
 | --- | --- | --- |
 | [OCPINN](https://github.com/ZJUChEPSE/OCPINN-public) | Physics-informed neural networks with orthogonal collocation for chemical kinetics simulation. 用正交配置与物理信息神经网络模拟化学反应动力学。 | [Computers & Chemical Engineering](https://doi.org/10.1016/j.compchemeng.2026.109938) |
 | [LLMPIDTuner](https://github.com/ZJUChEPSE/LLMPIDTuner-public) | A physics-informed framework for PID tuning of chemical processes with large language model agents. 基于物理信息和大语言模型智能体的化工过程 PID 整定方法。 | [arXiv:2607.26594](https://arxiv.org/abs/2607.26594) |
+| LELMIN: [Original / 原仓库](https://github.com/dudukou/LELMIN) · [Group fork / 组织 Fork](https://github.com/ZJUChEPSE/LELMIN) | Open-source code released by Yang Hangrui for LLM-driven adaptive large neighborhood search in large-scale heat exchanger network design. Yang Hangrui 发布的大模型驱动自适应大邻域搜索代码，用于大规模换热网络综合（MIT）。 | [Chemical Engineering Science](https://doi.org/10.1016/j.ces.2026.125669) |
 
 ## Members and Projects / 成员与项目
 
@@ -36,6 +37,14 @@ Xiaodong Hong is a research scholar at the Hangzhou International Innovation Cen
 | [HEN_PhD](https://github.com/NicolasHong/HEN_PhD) | GAMS models and reproduction cases for six papers on heat-integrated water networks and heat exchanger network synthesis. 汇集六篇论文的 GAMS 模型与复现算例，涵盖热集成水网络及厂内、厂际换热网络综合。 | MIT |
 | [ASBO](https://github.com/NicolasHong/ASBO) | Python implementation of adaptive sampling Bayesian optimization for constrained black-box problems. 面向约束黑箱优化的自适应采样贝叶斯优化算法，附论文算例。[AIChE Journal](https://doi.org/10.1002/aic.18715) | MIT |
 | [HEART](https://github.com/NicolasHong/HEART) | Python research code for hydrogen demand forecasting, production and transport assessment, and supply-chain planning. 用于氢需求预测、制氢与储运路径评估及供应链规划的研究代码。 | Publicly viewable; all rights reserved / 公开可读，保留所有权利 |
+
+### Yang Hangrui
+
+[GitHub: @dudukou](https://github.com/dudukou)
+
+Yang Hangrui is the first author of the LELMIN paper and released the [original LELMIN repository](https://github.com/dudukou/LELMIN).
+
+Yang Hangrui 是 LELMIN 论文的第一作者，并在个人账号发布了项目原始代码。
 
 We will add more member projects here as they are shared. Each entry links to its original repository.
 
